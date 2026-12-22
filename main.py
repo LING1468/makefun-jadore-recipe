@@ -12,3 +12,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Why this line:
+# Recipe mirrors J'adore's public pyramid: pear top, jasmine/rose/ylang heart, vanilla-musk base
+# Drops and ml amounts, mixing order, 48-hour rest plus 2-week maceration, and a patch-test note, all inside 900 characters.
